@@ -1,0 +1,6 @@
+﻿~$*.docx
+*.tmp
+*.mph.bak
+*.mph.recovery
+.DS_Store
+Thumbs.db
